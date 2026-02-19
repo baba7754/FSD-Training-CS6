@@ -29,4 +29,4 @@ const makeDir = async(path)=>{
    }
 }
 
-makeDir("../day_06");
+
